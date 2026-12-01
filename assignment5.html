@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title> Student Registration Form
+
+    </title>
+</head>
+
+<body>
+    <h1>Student Registration Form</h1>
+    <p> Please complete all required fields marked with an asterisk(*)</p>
+    <form>
+        <fieldset>
+            <legend> Personal Information</legend>
+            <lable for="Student"> Student ID:*</lable>
+            <input type="text" id="Student" name="Student" required><br><br>
+            <lable for="fname">Full Nmae:*</lable>
+            <input type="text" id="fname" name="fname" required><br><br>
+            <lable for="Db"> Date of Birth:*</lable>
+            <input type="date" id="Db" name="Db" required><br><br>
+            <lable for="ED">Email Address:*</lable>
+            <input type="text" id="ED" name="ED" required><br><br>
+            <lable for="Ph">Phone number:</lable>
+            <input type="text" id="Ph" name="Ph" required><br><br>
+            <lable for="gender" required> Gender:</lable>
+            <input type="radio" id="MM" name="r1" value="Male" required>
+            <lable for="MM">Male</lable>
+            <input type="radio" id="FF" name="r1" value="Female" required>
+            <lable for="FF">Female</lable>
+            <input type="radio" id="OO" name="r1" value="Other" required>
+            <lable for="OO">Other</lable>
+        </fieldset>
+
+
+        <fieldset>
+            <legend> Academic Information</legend>
+            <lable for="CG"> Class/Grade</lable>
+            <select id="CG" name="CG">
+                <option value="--select Grade--" required>--Select Grate--</option>
+                <option value="Grade 9" required>Grade 9</option>
+                <option value="Grade 10" requierd>Grade 10</option>
+                <option value="Grade 11"required>Grade 11</option>
+                <option value="Grade 12"required>Grade 12</option>
+            </select><br><br>
+            <lable for="Sname">School Name:*</lable>
+            <input type="text" id="Sname" name="Sname" required><br><br>
+
+            <lable for="Hin">hobbies/Interests:</lable>
+            <input type="checkbox" id="c1" name="c1" value="sports" required>
+            <lable for="c1">Sports</lable>
+            <input type="checkbox" id="c2" name="c2" value="reading" required>
+            <lable for="c2">Reading</lable>
+            <input type="checkbox" id="c3" name="c3" value="coding"required>
+            <lable for="c3">Coding</lable>
+            <input type="checkbox" id="c4" name="c4" value="art"required>
+            <lable for="c4">Art</lable>
+            <input type="checkbox" id="c5" name="c5" value="music"required>
+            <lable for="c5">Music</lable>
+        </fieldset>
+        <fieldset>
+            <legend> Contact Information</legend>
+            <lable for="Hadd"> Home Address:</lable>
+            <textarea name="Hadd" rows="10" cols="30" placeholder="Enter your full address...."></textarea><br><br>
+            <lable for="Pg">Parent/Guardian Name:</lable>
+            <input type="text" id="Pg" name="PG"required><br><br>
+            <lable for="PP">Parent/Guardian Phone:</lable>
+            <input type="text" id="PP" name="PP"required><br><br>
+
+        </fieldset>
+        <fieldset>
+            <legend> Term and Conditions</legend>
+            <input type="checkbox" id="cc" name="cc" value="I "required>
+            <lable for="cc">I agree to the terms and conditions*</lable>
+
+        </fieldset><br><br>
+        <input type="submit" value="Register">
+        <input type="reset" value="Clear Form">
+    </form>
+
+</body>
+
+</html>
